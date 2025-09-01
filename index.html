@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechSavvies- Empowering the Future</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0d47a1;
+      padding: 20px 0;
+      text-align: center;
+      color: #fff;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffca28;
+    }
+
+    .hero {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(90deg, #1a237e, #0d47a1);
+    }
+
+    .hero h2 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: auto;
+      color: #cfd8dc;
+    }
+
+    .services {
+      padding: 60px 20px;
+      background: #fafafa;
+      color: #000;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      color: #0d47a1;
+    }
+
+    .service-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 30px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, background 0.3s;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: #e3f2fd;
+    }
+
+    .card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: #0d47a1;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #333;
+    }
+
+    footer {
+      background: #0d47a1;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      margin-top: 30px;
+      background: #0d47a1;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      font-size: 1rem;
+      transition: background 0.3s;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .contact-btn:hover {
+      background: #1565c0;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>TechSavvies</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Empowering the Future with Tech</h2>
+    <p>We deliver world-class tech solutions, from AI to web development, helping businesses innovate and scale.</p>
+    <a href="#contact" class="contact-btn">Get in Touch</a>
+  </section>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>We build fast, responsive, and user-friendly websites tailored to your business needs.</p>
+      </div>
+      <div class="card">
+        <h3>Mobile Apps</h3>
+        <p>End-to-end mobile app development for Android and iOS platforms.</p>
+      </div>
+      <div class="card">
+        <h3>Cloud Solutions</h3>
+        <p>We offer scalable cloud hosting, migration, and architecture setup for your projects.</p>
+      </div>
+      <div class="card">
+        <h3>Artificial Intelligence</h3>
+        <p>AI-powered automation, chatbots, analytics, and machine learning integration.</p>
+      </div>
+      <div class="card">
+        <h3>Cybersecurity</h3>
+        <p>Protect your digital assets with our advanced security and threat prevention systems.</p>
+      </div>
+      <div class="card">
+        <h3>Tech Consulting</h3>
+        <p>Strategic tech guidance to align your digital goals with business outcomes.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2025 TechSavvies. All rights reserved.</p>
+    <p>Email: info@techsavvies.com | Phone: +234 805 761 6770</p>
+  </footer>
+
+  <script>
+    
+    console.log("TechNova site loaded.");
+  </script>
+
+</body>
+</html>
